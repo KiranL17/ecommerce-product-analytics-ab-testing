@@ -1,0 +1,5 @@
+numpy>=1.26,<3
+pandas>=2.2,<3
+statsmodels>=0.14,<1
+streamlit>=1.40,<2
+pytest>=8,<9
